@@ -1,0 +1,7 @@
+# Python venv (render tooling)
+.venv/
+__pycache__/
+*.pyc
+
+# Packaged download archives (duplicate of svs/batch1/out)
+*.zip
